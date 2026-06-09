@@ -1,2 +1,3 @@
-# SigenCharge
-A smart charger to save the hassle of manual charging Sigenergy battery
+# ChargeSigenApp
+
+A smart iOS charger app to save the hassle of manually charging a Sigenergy battery at scheduled times.
